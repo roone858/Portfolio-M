@@ -333,7 +333,7 @@ export const experience = [
   {
     role: "Frontend Developer",
     company: "ZonNet Digital Solutions",
-    period: "July 2025 – 2026",
+    period: "July 2025 – Nov 2026",
     description:
       "Developing modern frontend experiences for educational platforms using React, TypeScript, and Tailwind CSS.",
     achievements: [
