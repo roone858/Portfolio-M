@@ -75,14 +75,17 @@ export function Mindset() {
         </header>
 
         <div className="mt-16 sm:mt-20">
-          <div className="mb-6 flex items-center justify-between lg:hidden">
+          <div
+            aria-hidden
+            className="mb-6 flex items-center justify-between lg:grid lg:grid-cols-3 lg:gap-8"
+          >
             <span className="flex items-center gap-2 font-display text-[0.6875rem] font-bold uppercase tracking-[0.22em] text-soft">
-              <span aria-hidden className="size-1.5 rounded-full bg-accent-red" />
+              <span className="size-1.5 rounded-full bg-accent-red" />
               Idea
             </span>
-            <span className="flex items-center gap-2 font-display text-[0.6875rem] font-bold uppercase tracking-[0.22em] text-soft">
+            <span className="flex items-center gap-2 font-display text-[0.6875rem] font-bold uppercase tracking-[0.22em] text-soft lg:col-start-3 lg:justify-end">
               Product
-              <span aria-hidden className="size-1.5 rounded-full bg-accent-red" />
+              <span className="size-1.5 rounded-full bg-accent-red" />
             </span>
           </div>
 
@@ -212,7 +215,12 @@ function StageCard({ stage, active }: { stage: MindsetStage; active: boolean }) 
             aria-hidden
           />
         </span>
-        <span className="font-display text-[0.8125rem] font-bold uppercase tracking-[0.18em] text-soft">
+        <span
+          className={cn(
+            "font-display text-[0.8125rem] font-bold uppercase tracking-[0.18em] transition-colors duration-500",
+            active ? "text-accent-red" : "text-soft",
+          )}
+        >
           {stage.label}
         </span>
       </div>

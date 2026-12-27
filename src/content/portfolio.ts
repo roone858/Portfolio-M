@@ -29,7 +29,7 @@ export const hero = {
 // Figures come from the CV (public/cv/mahmoud-gamal-cv.pdf). Keep them in sync with it.
 export const heroStats = [
   { value: "4+", label: "Years of experience" },
-  { value: "6", label: "Featured projects" },
+  { value: "9", label: "Featured projects" },
   { value: "2", label: "Languages shipped (EN · AR)" },
 ];
 
@@ -43,7 +43,7 @@ export const highlightStats = {
     { value: "5,000+", label: "Students on Dolphin" },
     { value: "40%", label: "Instructor efficiency gain" },
     { value: "35+", label: "Technologies in use" },
-    { value: "4", label: "Live websites" },
+    { value: "7", label: "Live websites" },
   ],
 };
 
@@ -162,6 +162,56 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "KAALEX",
+    category: "Company Website & Admin Platform",
+    description:
+      "Bilingual (English/Arabic) website and internal operations dashboard for KAALEX, a technology and digital growth company serving clients in Egypt and the Gulf — with marketing pages, role-based admin workspace, and a shared API for the companion mobile app.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "MySQL", "Drizzle ORM"],
+    highlights: [
+      "Bilingual EN/AR with RTL support",
+      "Role-based admin dashboard",
+      "Projects, tasks, clients & invoices",
+      "Shared API for web and mobile",
+    ],
+    preview: "market",
+    image: "/projects/kaalex.png",
+    liveUrl: "https://kaalex.com/",
+  },
+  {
+    name: "PharmKaal",
+    category: "Pharmacy Management System",
+    description:
+      "Arabic-first pharmacy management web app built for Egyptian pharmacies: point of sale by box, strip or tablet, batch and expiry tracking with FEFO stock, purchasing, returns, shifts and cash, customer credit, staff roles, and reports — with English UI and EGP pricing.",
+    tech: ["TanStack Start", "React", "TypeScript", "Vite", "MariaDB", "PWA"],
+    highlights: [
+      "POS by box, strip or tablet",
+      "Batch & expiry tracking (FEFO)",
+      "Six staff roles & audit log",
+      "Arabic (RTL) & English",
+      "Camera barcode scanning",
+    ],
+    preview: "shop",
+    image: "/projects/pharmkaal.png",
+    liveUrl: "https://pharmkaal.com/",
+  },
+  {
+    name: "Afandy Travel CRM",
+    category: "Travel & Visa CRM",
+    description:
+      "Arabic (RTL) customer and operations CRM for Afandy Travel's travel and visa services: unified WhatsApp and Messenger inbox, lead routing across teams, files and contracts, payment requests, follow-ups, and role-based data isolation with real-time collaboration.",
+    tech: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Socket.IO"],
+    highlights: [
+      "Unified WhatsApp & Messenger inbox",
+      "Lead routing & customer merge",
+      "Contracts, files & payments",
+      "Role-based permissions & phone masking",
+      "Real-time team updates",
+    ],
+    preview: "market",
+    image: "/projects/afandytravel.png",
+    liveUrl: "https://afandytravel.com/",
+  },
+  {
     name: "Mohamed Farghaly — Math Teacher",
     category: "Personal Website",
     description:
@@ -262,9 +312,28 @@ export const projects: Project[] = [
 
 export const experience = [
   {
+    role: "Full-Stack Developer",
+    company: "KAALEX",
+    period: "2026 – Present",
+    description:
+      "Building and maintaining KAALEX's bilingual (EN/AR) web platform — the public agency website, role-based internal dashboard, and the shared APIs behind the companion mobile app.",
+    achievements: [
+      "Built the public marketing site and internal operations dashboard in one Next.js application, with Arabic RTL and English interfaces.",
+      "Worked across KAALEX products including PharmKaal for Egyptian pharmacies and the Afandy Travel CRM.",
+    ],
+    responsibilities: [
+      "Next.js & React development",
+      "Bilingual EN/AR (RTL) interfaces",
+      "Role-based access control",
+      "REST & server-side APIs",
+      "MySQL / MariaDB schemas",
+      "Admin dashboards & internal tools",
+    ],
+  },
+  {
     role: "Frontend Developer",
     company: "ZonNet Digital Solutions",
-    period: "July 2025 – Present",
+    period: "July 2025 – 2026",
     description:
       "Developing modern frontend experiences for educational platforms using React, TypeScript, and Tailwind CSS.",
     achievements: [
